@@ -10,9 +10,9 @@
 cask "toki-beta" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.4.7"
+  version "3.4.8"
   # update-cask.sh replaces this after each release
-  sha256 arm: "5baada52cfe0ee1e658177b7ff3cf482543082c8850c9e967cf21effd8ce05d0", intel: "1280bba917971ea7f26f02d6a7e4a3885603efb9e700071760b09ec2529688ce"
+  sha256 arm: "730d0d378b0f74dabc3f8004fdacfdf1d987844deb5170ef5ef0d6c4c78a41e0", intel: "df681753b5fb4b608ebe04e6fe29052f3f847b5b8de34eb92a8f2b0542c58d86"
 
   # Prerelease tags publish the same per-architecture DMGs as stable; the filename carries
   # the base version, so the download URL combines the full tag with the base-version name.
