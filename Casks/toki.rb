@@ -5,9 +5,9 @@
 cask "toki" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.4.6"
+  version "3.4.7"
   # update-cask.sh replaces this after each release
-  sha256 arm: "c8093ed1c29641ea82283e912971135508d2f12426a9ed689012ec1efc6e628e", intel: "2cad6e7f116ff74a9cd621f90286b6c585fbed4c1706b756786c538d4eb264eb"
+  sha256 arm: "5baada52cfe0ee1e658177b7ff3cf482543082c8850c9e967cf21effd8ce05d0", intel: "1280bba917971ea7f26f02d6a7e4a3885603efb9e700071760b09ec2529688ce"
 
   url "https://github.com/aashutoshrathi/toki/releases/download/v#{version}/Toki_#{version}_#{arch}.dmg"
   name "Toki"
