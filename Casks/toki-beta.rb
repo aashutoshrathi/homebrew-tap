@@ -10,9 +10,9 @@
 cask "toki-beta" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.4.9-beta.2"
+  version "3.4.9-beta.3"
   # update-cask.sh replaces this after each release
-  sha256 arm: "0cea91d49dc009be8181751f3b381a6c6c74a2e7c21c74d981ada8ec7da30b72", intel: "9363d779240dbf70af04abb438113eb92f066d92a8dcfcda6d7019d720df9f2f"
+  sha256 arm: "1bb74c0a4dcd8b97e520cf73d35c4b0cefe2cfcf8c5ee4e60bb4d0138168ef18", intel: "0e4cb79766c9be5e7535ab493bdbc027af86c7b93031ef9b1c767bfa64231be5"
 
   # Prerelease tags publish the same per-architecture DMGs as stable; the filename carries
   # the base version, so the download URL combines the full tag with the base-version name.
@@ -24,6 +24,7 @@ cask "toki-beta" do
   depends_on macos: :sonoma
 
   app "Toki.app"
+  binary "#{appdir}/Toki.app/Contents/MacOS/Toki", target: "toki"
 
   conflicts_with cask: "toki"
 
