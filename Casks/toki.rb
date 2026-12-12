@@ -5,9 +5,9 @@
 cask "toki" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.4.8"
+  version "3.4.9"
   # update-cask.sh replaces this after each release
-  sha256 arm: "730d0d378b0f74dabc3f8004fdacfdf1d987844deb5170ef5ef0d6c4c78a41e0", intel: "df681753b5fb4b608ebe04e6fe29052f3f847b5b8de34eb92a8f2b0542c58d86"
+  sha256 arm: "ec97cf35177883aba1edd0f71f02e05bafc229322994b33df564562b179286a9", intel: "81f77be1761b1b42a235cdbe0d5704f267889cb33ecfb0b3ec171473858d7366"
 
   url "https://github.com/aashutoshrathi/toki/releases/download/v#{version}/Toki_#{version}_#{arch}.dmg"
   name "Toki"
@@ -17,6 +17,7 @@ cask "toki" do
   depends_on macos: :sonoma
 
   app "Toki.app"
+  binary "#{appdir}/Toki.app/Contents/MacOS/Toki", target: "toki"
 
   # Homebrew checks the incoming cask's declarations, so both sides must declare the
   # conflict for the mutual exclusion to hold in both install directions.
